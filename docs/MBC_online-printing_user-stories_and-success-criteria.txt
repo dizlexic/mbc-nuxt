@@ -1,0 +1,200 @@
+ONLINE PRINTING — USER STORIES & PAGE SUCCESS CRITERIA
+Version: MVP v1
+Principle: Print as submitted. Exception-only intervention.
+
+PRIMARY USER STORIES (CUSTOMER)
+
+US-1: Fast, No-Friction Printing
+As a customer, I want to upload my file, pay online, and know when to pick it up without talking to anyone.
+
+Success:
+- No account creation required
+- Pricing visible early
+- Clear pickup expectations after payment
+
+US-2: Confidence My Order Was Received
+As a customer, I want confirmation that my file and payment went through so I don’t need to follow up.
+
+Success:
+- Immediate confirmation screen
+- Email confirmation with order summary
+- Clear explanation of what happens next
+
+US-3: Predictable Outcomes
+As a customer, I want my document printed exactly as submitted so I’m not delayed by edits.
+
+Success:
+- No surprise edits
+- Clear notice that files are printed as submitted
+- Issues may be flagged, not fixed
+
+US-4: Simple Choices
+As a customer, I want limited, clear options so I don’t need printing knowledge.
+
+Success:
+- Preset defaults
+- Plain-language options
+- No advanced settings
+
+US-5: Clear Pickup Expectations
+As a customer, I want to know when and where to pick up my order.
+
+Success:
+- Pickup timing stated
+- Location and hours included
+- No implied rush unless explicitly stated
+
+STAFF / ADMIN USER STORIES
+
+AS-1: Orders Are Print-Ready
+As staff, I want incoming orders to be ready to print without opening files unless there’s a problem.
+
+Success:
+- Standardized file intake
+- Clear print specifications
+- Minimal decision-making
+
+AS-2: Exception-Only Intervention
+As staff, I want to flag broken or risky files without fixing them.
+
+Success:
+- Clear criteria for printable vs needs attention
+- Ability to pause or reject orders
+- Standard customer messaging
+
+AS-3: No Accidental Design Support
+As staff, I want to avoid customers expecting design help during printing.
+
+Success:
+- Strong boundary language in the flow
+- No prompts implying edits
+- Design services positioned separately
+
+PAGE-BY-PAGE SUCCESS CRITERIA
+
+PAGE 1 — PRINT TYPE SELECTION
+Purpose: Start quickly and orient the user.
+
+User intent:
+- I want to order printing.
+
+Required understanding:
+- What type of printing I’m ordering
+- Pricing begins here
+
+Success:
+- One print type selected
+- Pricing visible
+- No technical decisions required
+
+Allowed errors:
+- Changing selection
+
+Hard stops:
+- Cannot proceed without selection
+
+PAGE 2 — FILE UPLOAD
+Purpose: Collect the file with minimal friction.
+
+User intent:
+- I want to upload my file.
+
+Required understanding:
+- Accepted file types
+- Files print as submitted
+
+Success:
+- File uploads successfully
+- Visual confirmation of file attached
+- Print-as-submitted notice visible
+
+Allowed errors:
+- Low-quality or imperfect files (warning only)
+
+Hard stops:
+- Unsupported file types
+- Corrupt or unreadable files
+
+PAGE 3 — OPTIONS & QUANTITY
+Purpose: Confirm simple print specifications.
+
+User intent:
+- I want this printed correctly.
+
+Required understanding:
+- Quantity
+- Color vs black and white
+- Single- or double-sided where applicable
+
+Success:
+- Defaults preselected
+- Price updates in real time
+- Plain-language labels
+
+Allowed errors:
+- Changing quantities
+
+Hard stops:
+- Quantity missing
+- Invalid option combinations
+
+PAGE 4 — REVIEW & PAY
+Purpose: Final confirmation and payment.
+
+User intent:
+- I want to double-check and pay.
+
+Required understanding:
+- Final price
+- Pickup timeline
+- No edits or proofs included
+
+Success:
+- Clear order summary
+- Pickup expectations stated
+- Payment completes successfully
+
+Allowed errors:
+- Navigating back to edit prior steps
+
+Hard stops:
+- Payment failure
+- Missing required fields
+
+PAGE 5 — CONFIRMATION & NEXT STEPS
+Purpose: Reduce follow-up and confusion.
+
+User intent:
+- I want to know what happens now.
+
+Required understanding:
+- When the order will be ready
+- How notification works
+- Where to pick up
+
+Success:
+- Confirmation screen displayed
+- Email confirmation sent automatically
+- Clear pickup instructions provided
+
+Allowed errors:
+- None
+
+Hard stops:
+- None
+
+EXPLICIT NON-GOALS
+
+- No file editing or fixing
+- No live proofs
+- No guaranteed rush turnaround unless stated
+- No design feedback within the print flow
+- No staff-initiated design assistance
+
+DEFINITION OF MVP COMPLETE
+
+The Online Printing feature is complete when:
+- All five pages meet their success criteria
+- Boundaries are explicit in copy
+- Staff can process orders without customer interaction
+- Customers can order, pay, and pick up without confusion

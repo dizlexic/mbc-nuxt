@@ -1,0 +1,141 @@
+MBC Website Style Guide (Vuetify)
+
+1. Brand Voice & Positioning
+----------------------------
+
+Brand Promise:
+Your place to get more done.
+
+Tone Characteristics:
+- Professional, calm, and supportive
+- Approachable but not playful
+- Confident without corporate stiffness
+- Optimized for clarity and usability
+
+Guiding Principle:
+If a design decision adds friction, complexity, or visual noise, it is likely incorrect.
+
+2. Typography
+-------------
+
+Typography must be implemented using Vuetify’s typography system and applied consistently through semantic components (v-heading, v-text, etc.) rather than custom CSS wherever possible.
+
+Font Stack:
+- Headings (H1–H3): Montserrat ExtraBold
+- Subheadings (H4–H6): Lato Medium
+- Body Text: Lato Regular
+
+Vuetify Typography Mapping (Recommended):
+- Primary Page Headings: text-h3 font-weight-bold
+- Section Headings: text-h5 font-weight-medium
+- Subsection Labels: text-subtitle-1
+- Body Copy: text-body-1
+- Helper / Meta Text: text-body-2 text-medium-emphasis
+
+Notes:
+- Avoid mixing font weights within a single heading.
+- Headings should not exceed two lines on desktop where possible.
+- Do not use all-caps except for small UI labels or buttons.
+
+3. Color Palette
+----------------
+
+All colors should be implemented using Vuetify’s built-in color classes or a custom theme configuration, not hard-coded hex values in components.
+
+Primary Palette (Vuetify Tokens):
+- Primary Brand Accent: cyan-darken-3
+- Secondary Accent: deep-purple-lighten-1
+- Background (Light): grey-lighten-2
+- Primary Text / Dark UI: blue-grey-darken-4
+- Secondary Text: blue-grey-darken-3
+- Borders / Subtle UI: blue-grey-lighten-2
+
+Usage Rules:
+- Cyan is the primary call-to-action color.
+- Purple is used sparingly for emphasis or secondary actions.
+- Blue-grey tones dominate layout, text, and UI chrome.
+- Avoid introducing additional colors without updating this document.
+
+4. Buttons & Actions
+--------------------
+
+Buttons should use Vuetify button components exclusively.
+
+Primary Actions:
+- color="cyan-darken-3"
+- variant="flat" or "elevated"
+- Used for: Submit, Order, Book, Continue
+
+Secondary Actions:
+- color="deep-purple-lighten-1"
+- variant="outlined"
+- Used for: Learn More, Secondary Navigation
+
+Button Guidelines:
+- One primary action per view whenever possible.
+- Avoid stacking multiple filled buttons together.
+- Use icons only when they improve clarity (e.g., print, upload).
+
+5. Layout & Spacing
+-------------------
+
+Layout Principles:
+- Clean, linear layouts
+- Generous white space
+- Content grouped in cards or sections with clear hierarchy
+
+Vuetify Standards:
+- Use v-container, v-row, v-col
+- Prefer max-width="lg" for reading-heavy pages
+- Avoid edge-to-edge text blocks on desktop
+
+Spacing Rules:
+- Section padding: py-8 minimum
+- Card padding: pa-4 to pa-6
+- Avoid arbitrary margin values
+
+6. Cards & Surfaces
+-------------------
+
+Cards are a core UI pattern for services, pricing, and informational blocks.
+
+Card Guidelines:
+- Use subtle elevation (elevation="1–2")
+- Avoid heavy shadows
+- Backgrounds should remain light unless used for emphasis
+
+7. Icons
+--------
+
+- Use Material Design Icons (Vuetify default)
+- Icons should support text, not replace it
+- Avoid decorative icons without functional meaning
+
+8. Accessibility & Readability
+------------------------------
+
+Minimum Standards:
+- Sufficient color contrast for all text
+- No text over busy backgrounds
+- Button labels must be explicit (avoid "Click here")
+
+9. Do / Don’t Summary
+---------------------
+
+Do:
+- Use Vuetify tokens and components
+- Maintain consistent spacing and hierarchy
+- Optimize for clarity and speed of use
+
+Don’t:
+- Introduce custom fonts or colors ad hoc
+- Over-style UI elements
+- Mix multiple visual moods on one page
+
+10. Future Updates
+------------------
+
+This document should be updated when:
+- New brand colors or typography are introduced
+- Major UI components are added
+- Accessibility standards change

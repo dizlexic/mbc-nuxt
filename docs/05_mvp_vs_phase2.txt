@@ -1,0 +1,18 @@
+MVP VS PHASE 2 — FEATURE SCOPE
+
+MVP INCLUDES:
+- Business Services pages
+- Online printing and payment
+- Basic user accounts
+- Transparent pricing
+- Manual scheduling and fulfillment
+
+PHASE 2:
+- Online booking
+- Online membership billing
+- Saved print presets
+- Admin dashboards
+- Content marketing
+
+RULE:
+If a feature does not help someone complete a task today or reduce staff workload, it is not MVP.

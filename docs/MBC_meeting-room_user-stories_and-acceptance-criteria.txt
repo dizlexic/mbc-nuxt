@@ -1,0 +1,166 @@
+MEETING ROOM — USER STORIES & ACCEPTANCE CRITERIA
+Scope: Shared meeting room usage and booking
+Applies to: Office clients, coworking members, non-members
+Excludes: Large events, after-hours staff supervision, catering
+Principle: Fair access, predictable coordination, minimal staff involvement.
+
+PRIMARY USER STORIES
+
+MR-1: Included Usage for Members
+As an office or coworking client, I want to use the meeting room as part of my membership up to a defined limit.
+
+Acceptance criteria:
+- Office and coworking clients receive 6 hours per calendar month during business hours
+- Usage tracked against the account
+- Unused hours do not roll over
+- Included hours apply during regular business hours only
+
+MR-2: Paid Access for Non-Members
+As a non-member, I want to rent the meeting room without joining a membership.
+
+Acceptance criteria:
+- Meeting room available at $20 per hour
+- 2-hour minimum enforced
+- Payment required before or at time of booking
+- No membership implied by rental
+
+MR-3: See Availability Before Booking
+As a user, I want to see when the meeting room is available so I can plan without asking staff.
+
+Acceptance criteria:
+- Shared, read-only calendar visible to clients
+- Calendar shows available and booked times
+- Calendar does not display booking owner details
+- Calendar is the source of truth for availability
+
+MR-4: Simple Booking Process
+As a user, I want to reserve the meeting room without back-and-forth communication.
+
+Acceptance criteria:
+- Booking method clearly defined
+- Availability confirmed via calendar
+- Confirmation provided once booked
+- No tentative holds without confirmation
+
+MR-5: Clear Time Boundaries
+As a user, I want to know exactly when my booking starts and ends.
+
+Acceptance criteria:
+- Bookings have defined start and end times
+- Setup and cleanup included in booked time
+- Users vacate the room on time
+- Buffer time enforced if applicable
+
+MR-6: Predictable Room Setup
+As a user, I want to know what the meeting room includes so I can plan accordingly.
+
+Acceptance criteria:
+- Standard room setup documented
+- Included amenities clearly listed
+- No guarantee of custom setup unless explicitly offered
+
+ACCOUNT & BILLING USER STORIES
+
+MR-7: Usage Tracking for Members
+As a member, I want to know how many included hours I have remaining.
+
+Acceptance criteria:
+- Remaining hours visible to the account holder
+- Usage deducted accurately
+- Overages clearly identified
+
+MR-8: Paid Overages
+As a member, I want to book beyond my included hours without confusion.
+
+Acceptance criteria:
+- Overages billed at $20 per hour
+- 2-hour minimum applies to paid time
+- Charges communicated before booking confirmation
+
+AFTER-HOURS USER STORIES (MEMBERS ONLY)
+
+MR-9: Casual After-Hours Use
+As a member, I want to use the meeting room after hours without worrying about charges.
+
+Acceptance criteria:
+- After-hours use included at no additional cost
+- After-hours use limited to members and their guests
+- No hourly charges apply after hours
+
+MR-10: Optional After-Hours Reservation
+As a member, I want the option to reserve the meeting room after hours to avoid conflicts.
+
+Acceptance criteria:
+- Calendar reservations available after hours
+- Booking encouraged but not required
+- Reservations take priority over unreserved use
+
+MR-11: Conflict-Free Expectations
+As a member, I want to know what happens if two groups want the room after hours.
+
+Acceptance criteria:
+- Reserved bookings take precedence
+- First-come-first-serve applies only when no booking exists
+- Members expected to yield to reserved use
+
+STAFF / OPERATIONAL USER STORIES
+
+AS-MR-1: Automated Tracking
+As staff, I want the system to track usage so I don’t calculate hours manually.
+
+Acceptance criteria:
+- Included and paid hours clearly separated
+- Monthly resets automatic
+- Usage visible at a glance
+
+AS-MR-2: Enforceable Rules
+As staff, I want booking and pricing rules I can enforce without debate.
+
+Acceptance criteria:
+- Pricing and limits posted
+- Staff reference policy, not discretion
+- No ad-hoc exceptions without approval
+
+AS-MR-3: Clean Turnover
+As staff, I want the room returned to usable condition after each use.
+
+Acceptance criteria:
+- Users responsible for basic reset
+- Damage or excessive mess documented
+- Repeat issues handled per policy
+
+AS-MR-4: No After-Hours Enforcement
+Acceptance criteria:
+- No staff presence required after hours
+- No staff dispute resolution after hours
+- Conflicts resolved by posted policy
+
+ACCEPTANCE CRITERIA BY USER TYPE
+
+OFFICE / COWORKING CLIENTS
+- 6 hours per month included during business hours
+- Paid overages allowed
+- Free after-hours use
+- Same conduct rules as all users
+
+NON-MEMBERS
+- $20 per hour rate
+- 2-hour minimum enforced
+- No after-hours access
+- Payment required
+
+EXPLICIT NON-GOALS (MEETING ROOM)
+
+- No guaranteed availability
+- No free usage beyond stated limits
+- No custom room setups by default
+- No staff-managed scheduling conflicts
+- No assumption of priority over other users
+
+DEFINITION OF MEETING ROOM MVP COMPLETE
+
+Meeting room usage is complete when:
+- Users understand pricing, limits, and after-hours rules
+- Calendar prevents most conflicts
+- Included hours and after-hours use are enforced consistently
+- Staff are not mediating bookings or disputes

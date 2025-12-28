@@ -1,0 +1,140 @@
+STAFF OPERATIONS — USER STORIES & ACCEPTANCE CRITERIA
+Scope: Account management, daily operations, enforcement, and exception handling
+Excludes: Technical implementation details, accounting systems
+Principle: Clear authority, minimal discretion, predictable workflows.
+
+CORE STAFF USER STORIES
+
+AS-1: Clear Account Visibility
+As staff, I want to quickly understand who a customer is and what services they are entitled to.
+
+Acceptance criteria:
+- Each customer has a single account record
+- Active services are clearly listed (workspace, mail, printing)
+- Account status is obvious (active, paused, overdue, terminated)
+- No guessing about permissions
+
+AS-2: Simple Account Creation
+As staff, I want to create or activate accounts without custom setup each time.
+
+Acceptance criteria:
+- Standard account types exist (workspace user, mail user, office renter)
+- Required information is predefined
+- No staff-written explanations required to onboard
+
+AS-3: Boundary Enforcement Without Escalation
+As staff, I want rules I can point to so enforcement is not personal.
+
+Acceptance criteria:
+- Policies are written and posted
+- Staff can reference rules verbatim
+- No expectation to negotiate exceptions in real time
+
+AS-4: Controlled Exceptions
+As staff, I want a way to handle unusual situations without setting precedent.
+
+Acceptance criteria:
+- Exceptions are documented
+- Exceptions do not automatically become new rules
+- Staff are not expected to invent solutions on the spot
+
+ACCOUNT MANAGEMENT
+
+AS-5: Predictable Account Changes
+As staff, I want account changes to follow clear paths.
+
+Acceptance criteria:
+- Upgrade, downgrade, pause, and cancel paths are defined
+- Effective dates are clear
+- No retroactive changes without explicit approval
+
+AS-6: Identity & Authorization Checks
+As staff, I want to know who is allowed to access services tied to an account.
+
+Acceptance criteria:
+- Authorized users listed per account
+- ID required where appropriate
+- No implied access for friends, family, or coworkers
+
+DAILY OPERATIONS
+
+AS-7: Self-Service First
+As staff, I want customers to complete routine actions without staff involvement.
+
+Acceptance criteria:
+- Clear signage and instructions exist
+- Staff intervention is not the default
+- Questions decrease over time
+
+AS-8: Capacity & Availability Awareness
+As staff, I want to understand space and service limits at a glance.
+
+Acceptance criteria:
+- Workspace capacity defined
+- Mail storage limits known
+- Printing queues visible
+
+AS-9: Calm Conflict Resolution
+As staff, I want guidance for challenged rules.
+
+Acceptance criteria:
+- Policy restated once
+- Escalation steps defined
+- Staff not required to debate policy merits
+
+SERVICE-SPECIFIC STAFF STORIES
+
+WORKSPACE
+AS-WORK-1: Seating & Behavior Enforcement
+Acceptance criteria:
+- First-come rules posted
+- Noise and call expectations documented
+- Staff may relocate users for operational reasons
+
+MAIL SERVICES
+AS-MAIL-1: Mail Custody Integrity
+Acceptance criteria:
+- Mail never opened
+- Mail released only to authorized individuals
+- Handling follows written procedure
+
+PRINTING
+AS-PRINT-1: Print-as-Submitted Enforcement
+Acceptance criteria:
+- Staff do not modify files
+- Issues flagged, not fixed
+- Customers referred to design services if needed
+
+STAFF AUTHORITY & LIMITS
+
+AS-10: Clear “No” Language
+As staff, I want approved language for refusing requests.
+
+Acceptance criteria:
+- Pre-approved refusal phrasing exists
+- Refusals reference policy, not opinion
+- Staff not expected to soften boundaries
+
+AS-11: Protection from Scope Creep
+As staff, I want protection from unpaid work expansion.
+
+Acceptance criteria:
+- Clear definitions of included services
+- Add-ons require explicit approval
+- Staff time respected as finite
+
+EXPLICIT NON-GOALS (STAFF OPERATIONS)
+
+- Staff do not act as advocates against policy
+- Staff do not invent pricing or services
+- Staff do not provide legal, tax, or business advice
+- Staff do not manage customer emotions beyond professionalism
+- Staff do not override policy for convenience
+
+DEFINITION OF STAFF OPERATIONS MVP COMPLETE
+
+Staff operations are complete when:
+- Staff can answer “Can I do this?” without guessing
+- Rules enforceable without conflict
+- Exceptions rare and documented
+- Core services run without staff burnout

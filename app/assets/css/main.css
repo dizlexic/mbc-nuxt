@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme static {
+  --font-sans: 'Lato', sans-serif;
+  --font-heading: 'Montserrat', sans-serif;
+
+  --color-mbc-cyan: #006064;
+  --color-mbc-purple: #7E57C2;
+  --color-mbc-grey-light: #E0E0E0;
+  --color-mbc-dark: #263238;
+  --color-mbc-dark-muted: #37474F;
+  --color-mbc-border: #B0BEC5;
+
+  /* Redefining primary as mbc-cyan for Nuxt UI */
+  --color-primary-50: #e0f7f8;
+  --color-primary-100: #b2ebed;
+  --color-primary-200: #80dde1;
+  --color-primary-300: #4dcfd5;
+  --color-primary-400: #26c4cc;
+  --color-primary-500: #00b8c3;
+  --color-primary-600: #00aab2;
+  --color-primary-700: #0099a0;
+  --color-primary-800: #00898e;
+  --color-primary-900: #006064; /* Our brand color at 900 */
+  --color-primary-950: #003a3d;
+
+  --color-neutral-50: #eceff1;
+  --color-neutral-100: #cfd8dc;
+  --color-neutral-200: #b0bec5;
+  --color-neutral-300: #90a4ae;
+  --color-neutral-400: #78909c;
+  --color-neutral-500: #607d8b;
+  --color-neutral-600: #546e7a;
+  --color-neutral-700: #455a64;
+  --color-neutral-800: #37474f;
+  --color-neutral-900: #263238;
+  --color-neutral-950: #1a2327;
+}
+
+html {
+  scroll-behavior: smooth;
+}

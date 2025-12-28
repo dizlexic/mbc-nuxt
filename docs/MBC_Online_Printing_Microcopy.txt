@@ -1,0 +1,183 @@
+MBC Website – Online Printing Microcopy
+
+Audience: General Public and Small Businesses
+Tone: Plainspoken Midwest Professional
+Voice: We
+Purpose: Reduce ordering errors and set clear expectations for online printing
+
+--------------------------------
+GLOBAL HELPER TEXT
+--------------------------------
+
+Order printing online for simple, print-ready files.
+Files are printed exactly as submitted. If you’re unsure, please contact us before ordering.
+
+--------------------------------
+UPLOAD SCREEN
+--------------------------------
+
+Upload your file
+
+Accepted file types:
+PDF, JPG, PNG
+
+Helper text:
+For best results, upload a print-ready file at full resolution.
+Files are printed as submitted without edits.
+
+--------------------------------
+FILE REVIEW NOTICE
+--------------------------------
+
+Please review your file carefully.
+
+We do not correct spelling, margins, layout, formatting, or cropping on online orders.
+
+--------------------------------
+PRINT TYPE SELECTION
+--------------------------------
+
+What are you printing?
+
+- Documents & Handouts
+- Photos
+
+--------------------------------
+DOCUMENT PRINTING OPTIONS
+--------------------------------
+
+Paper Size:
+- 8.5 x 11 (Standard Letter)
+- 8.5 x 14 (Legal)
+- 11 x 17 (Tabloid)
+
+Helper text:
+Select the size your file was designed for.
+
+--------------------------------
+
+Paper Type:
+- Standard paper
+- Premium paper
+- Cardstock
+
+Helper text:
+Heavier paper is best for flyers and handouts.
+
+--------------------------------
+
+Color:
+- Black & White
+- Color
+
+--------------------------------
+
+Print Sides:
+- Single-sided
+- Double-sided
+
+Helper text:
+Double-sided prints flip on the long edge by default.
+
+--------------------------------
+
+Finishing:
+- None
+- Stapling
+- Hole punching
+- Wire binding
+
+Helper text:
+Finishing adds processing time.
+Wire binding works best for multi-page documents.
+
+--------------------------------
+
+Trimming:
+- No trimming
+- Trim to size
+
+Helper text:
+Files must be set up correctly for trimming.
+Contact us if unsure.
+
+--------------------------------
+PHOTO PRINTING OPTIONS
+--------------------------------
+
+Photo Size:
+- 4 x 6
+- 8 x 10
+- 11 x 14
+- 12 x 18
+
+--------------------------------
+
+Finish:
+- Glossy
+- Matte
+
+Helper text:
+Glossy is vibrant.
+Matte reduces glare.
+
+--------------------------------
+
+Cropping Notice:
+
+Photos may be cropped to fit the selected size.
+We do not adjust or approve crops for online orders.
+
+--------------------------------
+
+Color Accuracy Notice:
+
+Photo colors may vary slightly from screen to print due to monitor and printer differences.
+
+--------------------------------
+QUANTITY
+--------------------------------
+
+Quantity
+
+No minimums. One print is fine.
+
+--------------------------------
+TURNAROUND & PICKUP
+--------------------------------
+
+Most simple print and photo jobs are completed during normal business hours.
+
+You’ll be notified when your order is ready for pickup.
+
+--------------------------------
+MEMBER BILLING NOTICE
+--------------------------------
+
+Members receive a printing discount and may have charges added directly to their monthly bill.
+
+--------------------------------
+REVIEW SCREEN
+--------------------------------
+
+Review your order carefully.
+
+Please confirm file, size, paper, finish, and quantity.
+
+Online orders are printed as submitted and cannot be changed once processing begins.
+
+--------------------------------
+ORDER CONFIRMATION
+--------------------------------
+
+Your order has been received.
+
+We’ll begin processing your order shortly and notify you when it’s ready for pickup.
+
+--------------------------------
+SAFETY NET MESSAGE
+--------------------------------
+
+Not sure this is right?
+
+If your project needs resizing, cropping help, or special handling, stop by or contact us before ordering online.

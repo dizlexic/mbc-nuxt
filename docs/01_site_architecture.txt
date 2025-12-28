@@ -1,0 +1,33 @@
+MOORE BUSINESS CENTER — SITE ARCHITECTURE (FINAL)
+
+PRIMARY GOAL:
+Drive walk-in and online-paid Business Services usage, with soft conversion into memberships.
+
+PRIMARY NAVIGATION:
+1. Business Services
+2. Workspace
+3. Mail Services
+4. Pricing
+5. About
+6. Contact / Visit
+
+PRIORITY:
+Business Services is the primary funnel and must always be first in navigation.
+
+PAGE TIERS:
+Tier 1 (Critical):
+- Business Services
+- Printing (online flow)
+- Pricing
+- Contact / Visit
+
+Tier 2 (Support):
+- Workspace
+- Mail Services
+- FAQ
+
+Tier 3 (Trust):
+- About
+- Legal pages
+
+NO BLOG OR CONTENT MARKETING AT LAUNCH.

@@ -1,0 +1,138 @@
+AFTER-HOURS & NON-BUSINESS HOURS ACCESS — POLICY
+Scope: Any time the business center is not open for staffed business hours
+Includes: Evenings, weekends, holidays
+Applies to: Members, private office tenants, authorized users
+Excludes: Public access, non-member general use, staffed services
+
+Purpose: Allow flexible access while maintaining safety, accountability, and minimal administrative burden.
+
+DEFINITIONS
+
+Business Hours
+Hours when staff are present and services are actively provided.
+
+After-Hours / Non-Business Hours
+Any time outside of posted business hours, including evenings, weekends, and holidays.
+
+Coworking Member
+An individual with workspace access but no private office lease.
+
+Private Office Tenant
+An individual or business leasing a private office.
+
+Authorized User
+An individual explicitly added to an account with defined access permissions.
+
+ELIGIBILITY FOR AFTER-HOURS ACCESS
+
+After-hours access is available to:
+- Active private office tenants
+- Active coworking members
+- Authorized users listed on eligible accounts
+
+After-hours access is not available to:
+- Non-members without a tenant host
+- Individuals without explicit account authorization
+- Individuals with inactive or terminated accounts
+
+ACCESS RULES (ALL USERS)
+
+- Entry is permitted only via approved access methods
+- Access credentials may not be shared
+- Doors must not be propped open
+- The space must be secured upon exit
+
+After-hours access exists only as part of an active account.
+
+GUEST POLICY AFTER HOURS
+
+Coworking Members
+- Guests are not permitted after hours
+- After-hours use is members-only
+
+Private Office Tenants
+- May host non-member guests after hours
+- Guests must be accompanied at all times
+- Guests may use:
+  - The tenant’s private office
+  - Kitchen and breakroom
+  - Restrooms
+  - Hallways and shared circulation areas
+  - Meeting room (if booked per policy)
+- Guests may not independently use coworking desks or workspace areas
+
+Responsibility:
+- Private office tenants are fully responsible for guest behavior
+- Violations by guests are treated as violations by the tenant
+
+PERMITTED USES AFTER HOURS
+
+Coworking Members may use:
+- Open workspace areas
+- Meeting room (per meeting room policy)
+- Common amenities designated for after-hours use
+
+Private Office Tenants may use:
+- Their assigned private office
+- Meeting room (per meeting room policy)
+- Kitchen and shared amenities
+- Shared spaces necessary for normal business operations
+
+MEETING ROOM AFTER HOURS (SUMMARY)
+
+- Available to members at no additional charge
+- Booking encouraged to prevent conflicts
+- Calendar reservations take priority
+- Coworking members: members only
+- Private office tenants: may host non-member guests
+
+PROHIBITED USES AFTER HOURS
+
+The following are not permitted:
+- Guest access by coworking members
+- Public, ticketed, or open-invitation events
+- Alcohol sales
+- Loud or disruptive activity
+- Any activity violating local laws or lease terms
+
+ENFORCEMENT & CONSEQUENCES (ALL-OR-NOTHING)
+
+After-hours access is not a separate or suspendable privilege.
+
+Violations of this policy may result in:
+- Termination of membership or tenancy
+- Immediate revocation of building access credentials
+- No probationary periods
+- No partial restrictions
+- No reinstatement of after-hours access as a standalone option
+
+For private office tenants:
+- Guest-related violations are attributed to the tenant account
+- Consequences apply to the tenant, not the guest
+
+Staff are not responsible for:
+- Tracking after-hours permissions
+- Managing suspended access states
+- Negotiating enforcement outcomes
+
+SAFETY & SECURITY
+
+- Staff are not on call after hours
+- Emergencies should be directed to appropriate services
+- Damage or incidents are documented and handled through standard account enforcement
+
+EXPLICIT NON-GOALS (AFTER HOURS)
+
+- No staff supervision
+- No informal exceptions
+- No temporary access states
+- No negotiation of enforcement outcomes
+- No ongoing tracking of after-hours privileges
+
+DEFINITION OF AFTER-HOURS ACCESS POLICY COMPLETE
+
+The policy is effective when:
+- After-hours access is clearly tied to account standing
+- Guests are allowed only where explicitly permitted
+- Casual use does not create liability or conflict
+- Staff are not placed in disciplinary or monitoring roles

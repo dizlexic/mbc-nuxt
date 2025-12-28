@@ -1,0 +1,25 @@
+ONLINE PRINTING — WORKFLOW SUMMARY (MVP)
+
+MODEL:
+Print-as-submitted with exception-only intervention.
+
+FLOW:
+1. Select print type
+2. Upload files and options
+3. Create account or sign in
+4. Review order and approve files
+5. Pay online
+6. Staff prints unless file is unprintable
+
+KEY POLICY:
+Files are printed as submitted. Staff only intervenes if a file cannot be printed.
+
+GOALS:
+- Fast checkout (<3 minutes)
+- Minimal staff decision-making
+- Clear separation between printing and paid design services
+
+OUT OF SCOPE:
+- File correction
+- Design review
+- Booking systems

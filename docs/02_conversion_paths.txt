@@ -1,0 +1,30 @@
+MOORE BUSINESS CENTER — CONVERSION PATHS
+
+TOP FUNNEL:
+- Walk-in users
+- Online printing customers
+- Notary / passport / fax users
+
+PRIMARY ENTRY POINTS:
+- Business Services page
+- Individual service pages
+- /printing landing page
+
+CONVERSION PATH 1:
+Business Service → Walk-in → Repeat Use → Membership
+
+CONVERSION PATH 2:
+Online Printing → Account Creation → Repeat Orders → Membership
+
+CONVERSION PATH 3:
+Mail Services Inquiry → Virtual Mailbox → Virtual Office
+
+IMPORTANT RULES:
+- No forced memberships
+- Printing is always available without membership
+- Membership is positioned as a money-saving convenience
+
+UPSELL LOCATIONS:
+- Order confirmation screen
+- Transactional emails
+- In-person pickup conversations

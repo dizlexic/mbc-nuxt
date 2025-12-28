@@ -1,0 +1,133 @@
+CLIENT ACCOUNT MANAGEMENT — USER STORIES & ACCEPTANCE CRITERIA
+Scope: Client-managed users, permissions, and shared access
+Applies to: Private offices, mail services, limited workspace access
+Excludes: Billing authority changes, contract amendments
+Principle: Clients manage their people; staff manage the rules.
+
+PRIMARY CLIENT USER STORIES
+
+CM-1: Add Authorized Users
+As an account holder, I want to add other people to my account so they can access shared services.
+
+Acceptance criteria:
+- Account holder can invite additional users
+- Invited users are associated with the primary account
+- Access limited to explicitly granted services
+- No implied full account ownership
+
+CM-2: Control Who Has Access
+As an account holder, I want to decide who can access my office or mailbox.
+
+Acceptance criteria:
+- Permissions selectable per user
+- Mail pickup, office access, and workspace access are distinct
+- No all-access by default unless chosen
+
+CM-3: Remove Access Without Staff Involvement
+As an account holder, I want to remove someone’s access immediately if needed.
+
+Acceptance criteria:
+- Account holder can deactivate users
+- Removal takes effect promptly
+- Staff intervention not required for routine removals
+
+CM-4: Clear Responsibility
+As an account holder, I want to understand that I am responsible for people I authorize.
+
+Acceptance criteria:
+- Responsibility language explicit
+- Account holder liable for misuse by authorized users
+- Staff not mediators in internal client disputes
+
+INVITED USER STORIES
+
+CM-5: Predictable Access
+As an invited user, I want to know exactly what I’m allowed to do.
+
+Acceptance criteria:
+- Permitted services clearly visible
+- No access beyond granted permissions
+- No ability to modify account settings
+
+CM-6: Clean Separation Between Accounts
+As an invited user, I want my access tied to one account, not multiple clients.
+
+Acceptance criteria:
+- Users linked to specific accounts
+- No cross-account access
+- Email reuse rules defined
+
+SERVICE-SPECIFIC CLIENT MANAGEMENT
+
+PRIVATE OFFICES
+CM-OFFICE-1: Shared Office Access
+Acceptance criteria:
+- Office access assigned per user
+- Guest access rules defined
+- Staff rely on account permissions, not verbal assurances
+
+MAIL SERVICES
+CM-MAIL-1: Mail Pickup Authorization
+Acceptance criteria:
+- Authorized mail pickup users designated by account holder
+- ID verification required
+- No mail released based on informal claims
+
+CM-MAIL-2: Mail Responsibility
+Acceptance criteria:
+- Account holder responsible for mail collected by authorized users
+- No staff tracking of internal handoffs
+
+WORKSPACE
+CM-WORK-1: Workspace Access Delegation
+Acceptance criteria:
+- Workspace access explicitly granted
+- Capacity rules apply equally
+- Invited users follow same workspace policies
+
+STAFF-RELATED CLIENT MANAGEMENT STORIES
+
+AS-CM-1: Trust the Account, Not the Story
+Acceptance criteria:
+- Staff rely on account record
+- Verbal claims insufficient
+- Account record is source of truth
+
+AS-CM-2: No Arbitration
+Acceptance criteria:
+- Staff defer to account holder of record
+- Internal disputes redirected to client
+- Staff enforce policy only
+
+ACCEPTANCE CRITERIA FOR CLIENT ACTIONS
+
+ADDING USERS
+- Initiated by account holder
+- Permissions explicitly selected
+- Confirmation provided
+
+REMOVING USERS
+- Initiated by account holder
+- Immediate or near-immediate effect
+- No staff approval required
+
+MODIFYING PERMISSIONS
+- Changes logged
+- Effective immediately or at stated time
+- No retroactive assumptions
+
+EXPLICIT NON-GOALS (CLIENT MANAGEMENT)
+
+- Clients cannot transfer account ownership
+- Clients cannot override policies
+- Clients cannot grant access they don’t have
+- Staff do not interpret informal authority
+- Staff do not restore access without account holder approval
+
+DEFINITION OF CLIENT MANAGEMENT MVP COMPLETE
+
+Client account management is complete when:
+- Clients manage their own users without staff involvement
+- Permissions explicit and enforceable
+- Staff rely on records, not conversations
+- Responsibility clearly assigned to account holder

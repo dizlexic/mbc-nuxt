@@ -1,0 +1,127 @@
+WORKSPACE — USER STORIES & ACCEPTANCE CRITERIA
+Scope: Coworking desks, casual workspace, private offices (excludes mail and printing)
+Principle: Flexible use, clear boundaries, minimal staff mediation.
+
+PRIMARY USER STORIES (MEMBERS / GUESTS)
+
+WS-1: Drop-In Productivity
+As a remote worker or local professional, I want to walk in, find a place to work, and get started quickly.
+
+Acceptance criteria:
+- Clear entry point for day-use or member check-in
+- Seating available without staff coordination when capacity allows
+- Wi-Fi access is obvious and reliable
+- No orientation required to begin working
+
+WS-2: Predictable Environment
+As a user, I want to know what kind of space this is so I’m not surprised by noise, activity, or expectations.
+
+Acceptance criteria:
+- Clear communication of workspace norms
+- Visible cues for quiet vs conversational areas
+- No implied guarantees of silence unless explicitly stated
+
+WS-3: Flexible Length of Stay
+As a user, I want to work for an hour or a full day without renegotiating terms.
+
+Acceptance criteria:
+- Pricing or access terms clearly indicate allowed duration
+- No need to re-check-in unless exceeding stated limits
+- Staff intervention only if limits are exceeded
+
+WS-4: Reliable Amenities
+As a user, I expect basic business amenities to work without asking.
+
+Acceptance criteria:
+- Wi-Fi credentials clearly posted or automatically provided
+- Power outlets accessible
+- Seating and surfaces adequate for laptop work
+- Shared amenities are self-explanatory
+
+WS-5: Low-Pressure Social Presence
+As a user, I want to work around other people without being forced into interaction.
+
+Acceptance criteria:
+- No required introductions or social rituals
+- Users may come and go without acknowledgment
+- Community interaction is optional, not assumed
+
+PRIVATE OFFICE USER STORIES
+
+WS-6: Dedicated, Professional Space
+As a private office renter, I want a consistent space that feels professional and under my control.
+
+Acceptance criteria:
+- Office access restricted to renter and approved guests
+- Space usable without daily setup
+- No shared use without explicit permission
+
+WS-7: Separation from Public Workspace
+As a private office renter, I want separation from casual coworking activity.
+
+Acceptance criteria:
+- Clear distinction between private offices and shared areas
+- No expectation of participation in coworking culture
+- Reduced noise and foot traffic compared to open workspace
+
+STAFF / OPERATIONAL USER STORIES
+
+AS-W1: Self-Directed Use
+As staff, I want users to be able to use the workspace without constant oversight.
+
+Acceptance criteria:
+- Signage and layout reduce questions
+- Rules are visible and simple
+- Most issues resolve without staff involvement
+
+AS-W2: Boundary Enforcement Without Debate
+As staff, I want clear rules so boundaries can be enforced without negotiation.
+
+Acceptance criteria:
+- Posted policies for noise, calls, guests, and hours
+- Clear escalation path for repeat or disruptive behavior
+- Staff are not required to adjudicate seating disputes
+
+AS-W3: Capacity Awareness
+As staff, I want to know when the space is full or nearing capacity.
+
+Acceptance criteria:
+- Defined capacity for open workspace
+- Clear guidance when capacity is reached
+- No overselling beyond physical limits
+
+ACCEPTANCE CRITERIA BY SPACE TYPE
+
+OPEN / CASUAL WORKSPACE
+- First-come, first-served seating
+- No seat reservations unless explicitly offered
+- Users manage their own belongings
+- Staff may relocate users only for operational reasons
+
+DEDICATED DESKS (IF OFFERED)
+- Desk reserved for assigned user
+- Other users do not use the desk
+- Clear labeling or mapping exists
+- Storage expectations defined
+
+PRIVATE OFFICES
+- Lockable or access-controlled
+- Usage terms defined in agreement
+- Included utilities and amenities clearly stated
+- Cleaning and maintenance responsibilities defined
+
+EXPLICIT NON-GOALS (WORKSPACE)
+
+- No guaranteed silence in shared areas
+- No childcare or supervision
+- No staff-mediated conflict resolution beyond policy enforcement
+- No promise of drop-in availability beyond capacity
+- No assumption that users want networking
+
+DEFINITION OF WORKSPACE MVP COMPLETE
+
+Workspace offering is complete when:
+- Users can enter, work, and leave without staff assistance
+- Expectations are clear before and during use
+- Staff intervention is the exception, not the norm
+- Workspace supports productivity without social pressure
